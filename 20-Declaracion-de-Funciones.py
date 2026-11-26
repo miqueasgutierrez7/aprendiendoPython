@@ -107,3 +107,7 @@ Así pues, hemos aprendido la sintaxis para declarar funciones. Ahora también s
 #Una función puede simplemente realizar una acción sin devolver nada o devolver un resultado específico. Si su función no devuelve nada, asignar su resultado a una variable o imprimirlo le dará None.
 
 #Declarar tus propias funciones hace que tu código sea más estructurado y reutilizable. Siempre que uses el mismo fragmento de código más de una vez, ¡intenta crear una función para él!
+
+
+#Practice
+
